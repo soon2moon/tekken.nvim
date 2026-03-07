@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="44" viewBox="0 0 320 44" fill="none">
+  <defs>
+    <linearGradient id="border_grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+
+    <linearGradient id="vibe_grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+
+    <style>
+      .label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        dominant-baseline: middle;
+        text-rendering: geometricPrecision;
+      }
+      .white-text { fill: #E5E7EB; }
+      .vibe-text { fill: url(#vibe_grad); font-weight: 700; }
+      .heart { fill: #EF4444; font-size: 18px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="318" height="42" rx="21" fill="#0F172A"/>
+  <rect x="1" y="1" width="318" height="42" rx="21" stroke="url(#border_grad)" stroke-width="2"/>
+
+  <!-- Left sparkles -->
+  <g transform="translate(34 22)">
+    <path d="M0 -8L1.2 -4.2L5 -3L1.2 -1.8L0 2L-1.2 -1.8L-5 -3L-1.2 -4.2L0 -8Z" fill="#FDE047"/>
+    <path d="M8 -2.5L8.6 -0.8L10.3 -0.2L8.6 0.4L8 2.1L7.4 0.4L5.7 -0.2L7.4 -0.8L8 -2.5Z" fill="#FEF08A"/>
+  </g>
+
+  <!-- Centered text line -->
+  <text x="160" y="23" class="label" text-anchor="middle">
+    <tspan class="white-text">Prompted with</tspan>
+    <tspan dx="8" class="heart">♥</tspan>
+    <tspan dx="8" class="white-text">by</tspan>
+    <tspan dx="8" class="vibe-text">Victor Vibe</tspan>
+  </text>
+
+  <!-- Right sparkles -->
+  <g transform="translate(286 22)">
+    <path d="M0 -8L1.2 -4.2L5 -3L1.2 -1.8L0 2L-1.2 -1.8L-5 -3L-1.2 -4.2L0 -8Z" fill="#FDE047"/>
+    <path d="M8 -2.5L8.6 -0.8L10.3 -0.2L8.6 0.4L8 2.1L7.4 0.4L5.7 -0.2L7.4 -0.8L8 -2.5Z" fill="#FEF08A"/>
+  </g>
+</svg>
